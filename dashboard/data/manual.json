@@ -3,9 +3,9 @@
  "facebook_group_members": {
   "label": "Miembros grupo Facebook 'Todo Motorhome Argentina'",
   "source": "Meta Graph API v21.0, grupo 425130551924347 (Todo Motorhome Argentina), campo member_count",
-  "value": 11720,
+  "value": 13844,
   "rounded": false,
-  "as_of": "2026-10-30",
+  "as_of": "2026-11-27",
   "status": "ok",
   "history": [
    {
@@ -27,9 +27,14 @@
     "date": "2026-10-30",
     "value": 11720,
     "rounded": false
+   },
+   {
+    "date": "2026-11-27",
+    "value": 13844,
+    "rounded": false
    }
   ],
-  "fetched_at": "2026-10-30T17:39:08.683305-03:00",
+  "fetched_at": "2026-11-27T17:35:45.377057-03:00",
   "last_error": null
  }
 }

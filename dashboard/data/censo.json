@@ -1,10 +1,10 @@
 {
  "source": "Supabase public.censo_responses (deleted_at is null)",
- "queried_at": "2026-10-30T20:39:03.174839+00:00",
+ "queried_at": "2026-11-27T20:34:50.858829+00:00",
  "totals": {
-  "unique_users": 7675,
-  "unique_emails": 7674,
-  "responses": 7944
+  "unique_users": 9497,
+  "unique_emails": 9496,
+  "responses": 9813
  },
  "daily": [
   {
@@ -1033,7 +1033,119 @@
   },
   {
    "date": "2026-10-30",
+   "new_users": 99
+  },
+  {
+   "date": "2026-10-31",
+   "new_users": 73
+  },
+  {
+   "date": "2026-11-01",
+   "new_users": 99
+  },
+  {
+   "date": "2026-11-02",
    "new_users": 66
+  },
+  {
+   "date": "2026-11-03",
+   "new_users": 37
+  },
+  {
+   "date": "2026-11-04",
+   "new_users": 54
+  },
+  {
+   "date": "2026-11-05",
+   "new_users": 19
+  },
+  {
+   "date": "2026-11-06",
+   "new_users": 17
+  },
+  {
+   "date": "2026-11-07",
+   "new_users": 15
+  },
+  {
+   "date": "2026-11-08",
+   "new_users": 21
+  },
+  {
+   "date": "2026-11-09",
+   "new_users": 74
+  },
+  {
+   "date": "2026-11-10",
+   "new_users": 169
+  },
+  {
+   "date": "2026-11-11",
+   "new_users": 43
+  },
+  {
+   "date": "2026-11-12",
+   "new_users": 87
+  },
+  {
+   "date": "2026-11-13",
+   "new_users": 67
+  },
+  {
+   "date": "2026-11-14",
+   "new_users": 55
+  },
+  {
+   "date": "2026-11-15",
+   "new_users": 46
+  },
+  {
+   "date": "2026-11-16",
+   "new_users": 38
+  },
+  {
+   "date": "2026-11-17",
+   "new_users": 34
+  },
+  {
+   "date": "2026-11-18",
+   "new_users": 83
+  },
+  {
+   "date": "2026-11-19",
+   "new_users": 135
+  },
+  {
+   "date": "2026-11-20",
+   "new_users": 105
+  },
+  {
+   "date": "2026-11-21",
+   "new_users": 57
+  },
+  {
+   "date": "2026-11-22",
+   "new_users": 66
+  },
+  {
+   "date": "2026-11-23",
+   "new_users": 70
+  },
+  {
+   "date": "2026-11-24",
+   "new_users": 101
+  },
+  {
+   "date": "2026-11-25",
+   "new_users": 88
+  },
+  {
+   "date": "2026-11-26",
+   "new_users": 56
+  },
+  {
+   "date": "2026-11-27",
+   "new_users": 14
   }
  ],
  "daily_responses": [
@@ -2063,7 +2175,119 @@
   },
   {
    "date": "2026-10-30",
+   "responses": 100
+  },
+  {
+   "date": "2026-10-31",
+   "responses": 75
+  },
+  {
+   "date": "2026-11-01",
+   "responses": 104
+  },
+  {
+   "date": "2026-11-02",
    "responses": 67
+  },
+  {
+   "date": "2026-11-03",
+   "responses": 38
+  },
+  {
+   "date": "2026-11-04",
+   "responses": 55
+  },
+  {
+   "date": "2026-11-05",
+   "responses": 19
+  },
+  {
+   "date": "2026-11-06",
+   "responses": 18
+  },
+  {
+   "date": "2026-11-07",
+   "responses": 16
+  },
+  {
+   "date": "2026-11-08",
+   "responses": 21
+  },
+  {
+   "date": "2026-11-09",
+   "responses": 77
+  },
+  {
+   "date": "2026-11-10",
+   "responses": 170
+  },
+  {
+   "date": "2026-11-11",
+   "responses": 43
+  },
+  {
+   "date": "2026-11-12",
+   "responses": 91
+  },
+  {
+   "date": "2026-11-13",
+   "responses": 67
+  },
+  {
+   "date": "2026-11-14",
+   "responses": 57
+  },
+  {
+   "date": "2026-11-15",
+   "responses": 49
+  },
+  {
+   "date": "2026-11-16",
+   "responses": 38
+  },
+  {
+   "date": "2026-11-17",
+   "responses": 34
+  },
+  {
+   "date": "2026-11-18",
+   "responses": 84
+  },
+  {
+   "date": "2026-11-19",
+   "responses": 137
+  },
+  {
+   "date": "2026-11-20",
+   "responses": 111
+  },
+  {
+   "date": "2026-11-21",
+   "responses": 57
+  },
+  {
+   "date": "2026-11-22",
+   "responses": 70
+  },
+  {
+   "date": "2026-11-23",
+   "responses": 71
+  },
+  {
+   "date": "2026-11-24",
+   "responses": 104
+  },
+  {
+   "date": "2026-11-25",
+   "responses": 89
+  },
+  {
+   "date": "2026-11-26",
+   "responses": 60
+  },
+  {
+   "date": "2026-11-27",
+   "responses": 14
   }
  ]
 }
