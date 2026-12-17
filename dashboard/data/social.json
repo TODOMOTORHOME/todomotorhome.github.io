@@ -1,16 +1,16 @@
 {
  "source": "Meta Graph API v21.0, página 110283964465949 (Todo Motorhome) + Instagram vinculado",
- "fetched_at": "2026-12-17T20:49:34.407946-03:00",
+ "fetched_at": "2026-12-17T20:53:15.846351-03:00",
  "as_of": "2026-12-17",
  "status": "ok",
  "last_error": null,
  "facebook_page_followers": {
-  "value": 4460,
-  "fan_count": 4460,
+  "value": 4471,
+  "fan_count": 4471,
   "rounded": false
  },
  "instagram_followers": {
-  "value": 25848,
+  "value": 25849,
   "username": "todomotorhome.ar",
   "rounded": false
  },
@@ -48,9 +48,9 @@
   },
   {
    "date": "2026-12-17",
-   "facebook_page_followers": 4460,
-   "facebook_page_fan_count": 4460,
-   "instagram_followers": 25848
+   "facebook_page_followers": 4471,
+   "facebook_page_fan_count": 4471,
+   "instagram_followers": 25849
   }
  ]
 }
