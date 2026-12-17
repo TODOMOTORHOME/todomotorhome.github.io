@@ -7833,36 +7833,176 @@
    "sessions": 586,
    "new_users": 359,
    "page_views": 2052
+  },
+  {
+   "date": "2026-11-27",
+   "users": 304,
+   "sessions": 354,
+   "new_users": 224,
+   "page_views": 1655
+  },
+  {
+   "date": "2026-11-28",
+   "users": 196,
+   "sessions": 239,
+   "new_users": 154,
+   "page_views": 1138
+  },
+  {
+   "date": "2026-11-29",
+   "users": 471,
+   "sessions": 545,
+   "new_users": 410,
+   "page_views": 2818
+  },
+  {
+   "date": "2026-11-30",
+   "users": 393,
+   "sessions": 452,
+   "new_users": 327,
+   "page_views": 2115
+  },
+  {
+   "date": "2026-12-01",
+   "users": 353,
+   "sessions": 400,
+   "new_users": 295,
+   "page_views": 1649
+  },
+  {
+   "date": "2026-12-02",
+   "users": 247,
+   "sessions": 285,
+   "new_users": 200,
+   "page_views": 1218
+  },
+  {
+   "date": "2026-12-03",
+   "users": 385,
+   "sessions": 468,
+   "new_users": 272,
+   "page_views": 1694
+  },
+  {
+   "date": "2026-12-04",
+   "users": 238,
+   "sessions": 290,
+   "new_users": 176,
+   "page_views": 996
+  },
+  {
+   "date": "2026-12-05",
+   "users": 229,
+   "sessions": 272,
+   "new_users": 188,
+   "page_views": 931
+  },
+  {
+   "date": "2026-12-06",
+   "users": 302,
+   "sessions": 358,
+   "new_users": 258,
+   "page_views": 1251
+  },
+  {
+   "date": "2026-12-07",
+   "users": 267,
+   "sessions": 324,
+   "new_users": 212,
+   "page_views": 1415
+  },
+  {
+   "date": "2026-12-08",
+   "users": 260,
+   "sessions": 303,
+   "new_users": 219,
+   "page_views": 1226
+  },
+  {
+   "date": "2026-12-09",
+   "users": 242,
+   "sessions": 298,
+   "new_users": 198,
+   "page_views": 1279
+  },
+  {
+   "date": "2026-12-10",
+   "users": 420,
+   "sessions": 505,
+   "new_users": 263,
+   "page_views": 1452
+  },
+  {
+   "date": "2026-12-11",
+   "users": 252,
+   "sessions": 296,
+   "new_users": 198,
+   "page_views": 933
+  },
+  {
+   "date": "2026-12-12",
+   "users": 180,
+   "sessions": 228,
+   "new_users": 152,
+   "page_views": 675
+  },
+  {
+   "date": "2026-12-13",
+   "users": 235,
+   "sessions": 275,
+   "new_users": 198,
+   "page_views": 1054
+  },
+  {
+   "date": "2026-12-14",
+   "users": 258,
+   "sessions": 312,
+   "new_users": 208,
+   "page_views": 1213
+  },
+  {
+   "date": "2026-12-15",
+   "users": 196,
+   "sessions": 232,
+   "new_users": 166,
+   "page_views": 901
+  },
+  {
+   "date": "2026-12-16",
+   "users": 150,
+   "sessions": 181,
+   "new_users": 119,
+   "page_views": 574
   }
  ],
  "periods": {
   "m2": {
-   "start": "2026-09-01",
-   "end": "2026-09-30",
-   "users": 3844,
-   "sessions": 5412,
-   "page_views": 22248
-  },
-  "m1": {
    "start": "2026-10-01",
    "end": "2026-10-31",
    "users": 23832,
    "sessions": 29493,
    "page_views": 125782
   },
-  "mtd": {
+  "m1": {
    "start": "2026-11-01",
-   "end": "2026-11-27",
-   "users": 9737,
-   "sessions": 12339,
-   "page_views": 50295
+   "end": "2026-11-30",
+   "users": 10758,
+   "sessions": 13738,
+   "page_views": 57370
+  },
+  "mtd": {
+   "start": "2026-12-01",
+   "end": "2026-12-17",
+   "users": 4125,
+   "sessions": 5437,
+   "page_views": 19589
   },
   "mtd_prev": {
-   "start": "2026-10-01",
-   "end": "2026-10-27",
-   "users": 18772,
-   "sessions": 23277,
-   "page_views": 99799
+   "start": "2026-11-01",
+   "end": "2026-11-17",
+   "users": 5688,
+   "sessions": 7253,
+   "page_views": 28699
   }
  },
  "periods_note": "usuarios únicos por período (runReport con ese rango de fechas, sin sumar días)",

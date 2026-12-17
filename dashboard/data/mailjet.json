@@ -4,22 +4,22 @@
   {
    "id": 10590623,
    "name": "Base de registrados",
-   "total": 13965,
-   "subscribed": 13693,
-   "unsubscribed": 272,
-   "spam_complaints": 27,
-   "blocked": 2552,
-   "hard_bounced": 236,
+   "total": 15119,
+   "subscribed": 14765,
+   "unsubscribed": 354,
+   "spam_complaints": 32,
+   "blocked": 3198,
+   "hard_bounced": 248,
    "main": true,
    "last_campaign": {
-    "id": 7770265308,
-    "name": "Email semanal 28",
+    "id": 7770779954,
+    "name": "Email semanal 31",
     "subject": "🚐 [[data:firstname:\"\"]], 6 Hallazgos de la semana en Todo Motorhome",
-    "sent_at": "2026-11-26T12:00:04-03:00",
-    "sent_label": "26/11/2026 12:00",
-    "processed": 13702,
-    "blocked": 196,
-    "blocked_rate": 1.43
+    "sent_at": "2026-12-17T12:00:04-03:00",
+    "sent_label": "17/12/2026 12:00",
+    "processed": 14759,
+    "blocked": 224,
+    "blocked_rate": 1.52
    }
   },
   {
@@ -360,7 +360,7 @@
   },
   {
    "date": "2026-10-29",
-   "unsubscribed": 12
+   "unsubscribed": 11
   },
   {
    "date": "2026-10-30",
@@ -461,6 +461,82 @@
   {
    "date": "2026-11-26",
    "unsubscribed": 10
+  },
+  {
+   "date": "2026-11-28",
+   "unsubscribed": 3
+  },
+  {
+   "date": "2026-11-29",
+   "unsubscribed": 1
+  },
+  {
+   "date": "2026-11-30",
+   "unsubscribed": 7
+  },
+  {
+   "date": "2026-12-02",
+   "unsubscribed": 1
+  },
+  {
+   "date": "2026-12-03",
+   "unsubscribed": 23
+  },
+  {
+   "date": "2026-12-04",
+   "unsubscribed": 6
+  },
+  {
+   "date": "2026-12-05",
+   "unsubscribed": 3
+  },
+  {
+   "date": "2026-12-06",
+   "unsubscribed": 3
+  },
+  {
+   "date": "2026-12-07",
+   "unsubscribed": 2
+  },
+  {
+   "date": "2026-12-08",
+   "unsubscribed": 1
+  },
+  {
+   "date": "2026-12-09",
+   "unsubscribed": 2
+  },
+  {
+   "date": "2026-12-10",
+   "unsubscribed": 14
+  },
+  {
+   "date": "2026-12-11",
+   "unsubscribed": 8
+  },
+  {
+   "date": "2026-12-12",
+   "unsubscribed": 2
+  },
+  {
+   "date": "2026-12-13",
+   "unsubscribed": 4
+  },
+  {
+   "date": "2026-12-14",
+   "unsubscribed": 4
+  },
+  {
+   "date": "2026-12-15",
+   "unsubscribed": 3
+  },
+  {
+   "date": "2026-12-16",
+   "unsubscribed": 1
+  },
+  {
+   "date": "2026-12-17",
+   "unsubscribed": 19
   }
  ],
  "note": "total/suscriptos/desuscriptos = contactos actuales de la lista. spam_complaints y blocked = eventos acumulados de todos los envíos a la lista (liststatistics; blocked ya no se muestra). last_campaign = última campaña enviada a la lista: blocked / processed de ese envío (campaignstatistics)."

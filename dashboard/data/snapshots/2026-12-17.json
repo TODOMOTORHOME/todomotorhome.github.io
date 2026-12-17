@@ -1,0 +1,92 @@
+{
+ "date": "2026-12-17",
+ "taken_at": "2026-12-17T20:49:34.407946-03:00",
+ "metrics": {
+  "censo_unique_users": 10187,
+  "censo_responses": 10535,
+  "ga_users_last7": 1691,
+  "ga_sessions_last7": 2029,
+  "ga_page_views_last7": 6802,
+  "st_users": 15243,
+  "st_listings": 1917,
+  "st_listings_published": 1813,
+  "st_transactions": 821,
+  "st_inquiries": 821,
+  "mj_total": 15119,
+  "mj_subscribed": 14765,
+  "mj_unsubscribed": 354,
+  "mj_spam": 32,
+  "mj_blocked": 3198,
+  "mj_blocked_rate_last": 1.52,
+  "mj_blocked_last": 224,
+  "mj_processed_last": 14759,
+  "fb_page_followers": 4460,
+  "ig_followers": 25848,
+  "fb_group_members": 15000
+ },
+ "mailjet_lists": [
+  {
+   "id": 10590623,
+   "name": "Base de registrados",
+   "total": 15119,
+   "subscribed": 14765,
+   "unsubscribed": 354,
+   "spam_complaints": 32,
+   "blocked": 3198,
+   "hard_bounced": 248,
+   "main": true,
+   "last_campaign": {
+    "id": 7770779954,
+    "name": "Email semanal 31",
+    "subject": "🚐 [[data:firstname:\"\"]], 6 Hallazgos de la semana en Todo Motorhome",
+    "sent_at": "2026-12-17T12:00:04-03:00",
+    "sent_label": "17/12/2026 12:00",
+    "processed": 14759,
+    "blocked": 224,
+    "blocked_rate": 1.52
+   }
+  },
+  {
+   "id": 10607649,
+   "name": "Base de No censados (Sharetribe menos supabase)",
+   "total": 2005,
+   "subscribed": 1997,
+   "unsubscribed": 8,
+   "spam_complaints": 0,
+   "blocked": 46,
+   "hard_bounced": 0,
+   "main": false,
+   "last_campaign": {
+    "id": 7761460710,
+    "name": "Censo Rodantero a registrados de todomotorhome, no censados",
+    "subject": "¿[[data:firstname:\"\"]]Ya sos parte del Censo Rodantero? 🇦🇷🚐",
+    "sent_at": "2026-06-28T19:30:01-03:00",
+    "sent_label": "28/06/2026 19:30",
+    "processed": 2005,
+    "blocked": 46,
+    "blocked_rate": 2.29
+   }
+  },
+  {
+   "id": 10692387,
+   "name": "Tiendas Oficiales - Expomotorhome 2026",
+   "total": 114,
+   "subscribed": 114,
+   "unsubscribed": 0,
+   "spam_complaints": 0,
+   "blocked": 0,
+   "hard_bounced": 1,
+   "main": false,
+   "last_campaign": {
+    "id": 7761768838,
+    "name": "Invitación Viaje Expomotorhome 2026 - Tiendas Oficiales",
+    "subject": "🚐 Sumá tu tienda al viaje empresarial a la 10ª Expo Motorhome 2026 (Curitiba, Brasil)",
+    "sent_at": "2026-07-15T09:00:01-03:00",
+    "sent_label": "15/07/2026 09:00",
+    "processed": 114,
+    "blocked": 0,
+    "blocked_rate": 0.0
+   }
+  }
+ ]
+}

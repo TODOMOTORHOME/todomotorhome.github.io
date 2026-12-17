@@ -1,21 +1,21 @@
 {
  "source": "Sharetribe Integration API",
  "totals": {
-  "users": 12053,
-  "listings": 1868,
+  "users": 15243,
+  "listings": 1917,
   "listings_by_state": {
-   "published": 1774,
-   "draft": 48,
-   "closed": 46
+   "published": 1813,
+   "draft": 51,
+   "closed": 53
   },
-  "transactions": 716,
-  "inquiries_without_payment": 716
+  "transactions": 821,
+  "inquiries_without_payment": 821
  },
  "transition_paths": {
-  "transition/inquire-without-payment": 716
+  "transition/inquire-without-payment": 821
  },
  "processes": {
-  "default-inquiry": 716
+  "default-inquiry": 821
  },
  "inquiry_rule": "Transacción con al menos una transición de consulta (nombre contiene 'inquire') y ninguna otra transición de pago (pay/purchase/request-payment/confirm-payment/stripe). Hoy todas usan el proceso default-inquiry con la única transición 'transition/inquire-without-payment'.",
  "daily": [
@@ -4613,10 +4613,346 @@
   },
   {
    "date": "2026-10-30",
-   "users": 74,
+   "users": 110,
    "listings": 0,
    "transactions": 0,
    "inquiries": 0
+  },
+  {
+   "date": "2026-10-31",
+   "users": 97,
+   "listings": 0,
+   "transactions": 0,
+   "inquiries": 0
+  },
+  {
+   "date": "2026-11-01",
+   "users": 123,
+   "listings": 0,
+   "transactions": 0,
+   "inquiries": 0
+  },
+  {
+   "date": "2026-11-02",
+   "users": 82,
+   "listings": 0,
+   "transactions": 0,
+   "inquiries": 0
+  },
+  {
+   "date": "2026-11-03",
+   "users": 42,
+   "listings": 1,
+   "transactions": 1,
+   "inquiries": 1
+  },
+  {
+   "date": "2026-11-04",
+   "users": 65,
+   "listings": 0,
+   "transactions": 0,
+   "inquiries": 0
+  },
+  {
+   "date": "2026-11-05",
+   "users": 28,
+   "listings": 2,
+   "transactions": 1,
+   "inquiries": 1
+  },
+  {
+   "date": "2026-11-06",
+   "users": 20,
+   "listings": 1,
+   "transactions": 2,
+   "inquiries": 2
+  },
+  {
+   "date": "2026-11-07",
+   "users": 19,
+   "listings": 0,
+   "transactions": 1,
+   "inquiries": 1
+  },
+  {
+   "date": "2026-11-08",
+   "users": 25,
+   "listings": 0,
+   "transactions": 2,
+   "inquiries": 2
+  },
+  {
+   "date": "2026-11-09",
+   "users": 98,
+   "listings": 1,
+   "transactions": 0,
+   "inquiries": 0
+  },
+  {
+   "date": "2026-11-10",
+   "users": 201,
+   "listings": 0,
+   "transactions": 0,
+   "inquiries": 0
+  },
+  {
+   "date": "2026-11-11",
+   "users": 53,
+   "listings": 2,
+   "transactions": 0,
+   "inquiries": 0
+  },
+  {
+   "date": "2026-11-12",
+   "users": 104,
+   "listings": 1,
+   "transactions": 0,
+   "inquiries": 0
+  },
+  {
+   "date": "2026-11-13",
+   "users": 81,
+   "listings": 1,
+   "transactions": 7,
+   "inquiries": 7
+  },
+  {
+   "date": "2026-11-14",
+   "users": 74,
+   "listings": 1,
+   "transactions": 3,
+   "inquiries": 3
+  },
+  {
+   "date": "2026-11-15",
+   "users": 60,
+   "listings": 0,
+   "transactions": 3,
+   "inquiries": 3
+  },
+  {
+   "date": "2026-11-16",
+   "users": 45,
+   "listings": 1,
+   "transactions": 1,
+   "inquiries": 1
+  },
+  {
+   "date": "2026-11-17",
+   "users": 43,
+   "listings": 1,
+   "transactions": 4,
+   "inquiries": 4
+  },
+  {
+   "date": "2026-11-18",
+   "users": 122,
+   "listings": 5,
+   "transactions": 3,
+   "inquiries": 3
+  },
+  {
+   "date": "2026-11-19",
+   "users": 180,
+   "listings": 6,
+   "transactions": 3,
+   "inquiries": 3
+  },
+  {
+   "date": "2026-11-20",
+   "users": 140,
+   "listings": 0,
+   "transactions": 0,
+   "inquiries": 0
+  },
+  {
+   "date": "2026-11-21",
+   "users": 72,
+   "listings": 3,
+   "transactions": 3,
+   "inquiries": 3
+  },
+  {
+   "date": "2026-11-22",
+   "users": 90,
+   "listings": 1,
+   "transactions": 0,
+   "inquiries": 0
+  },
+  {
+   "date": "2026-11-23",
+   "users": 100,
+   "listings": 1,
+   "transactions": 1,
+   "inquiries": 1
+  },
+  {
+   "date": "2026-11-24",
+   "users": 127,
+   "listings": 5,
+   "transactions": 1,
+   "inquiries": 1
+  },
+  {
+   "date": "2026-11-25",
+   "users": 109,
+   "listings": 1,
+   "transactions": 2,
+   "inquiries": 2
+  },
+  {
+   "date": "2026-11-26",
+   "users": 65,
+   "listings": 1,
+   "transactions": 4,
+   "inquiries": 4
+  },
+  {
+   "date": "2026-11-27",
+   "users": 38,
+   "listings": 1,
+   "transactions": 11,
+   "inquiries": 11
+  },
+  {
+   "date": "2026-11-28",
+   "users": 25,
+   "listings": 1,
+   "transactions": 3,
+   "inquiries": 3
+  },
+  {
+   "date": "2026-11-29",
+   "users": 107,
+   "listings": 1,
+   "transactions": 10,
+   "inquiries": 10
+  },
+  {
+   "date": "2026-11-30",
+   "users": 78,
+   "listings": 2,
+   "transactions": 8,
+   "inquiries": 8
+  },
+  {
+   "date": "2026-12-01",
+   "users": 64,
+   "listings": 3,
+   "transactions": 3,
+   "inquiries": 3
+  },
+  {
+   "date": "2026-12-02",
+   "users": 41,
+   "listings": 0,
+   "transactions": 0,
+   "inquiries": 0
+  },
+  {
+   "date": "2026-12-03",
+   "users": 33,
+   "listings": 0,
+   "transactions": 0,
+   "inquiries": 0
+  },
+  {
+   "date": "2026-12-04",
+   "users": 20,
+   "listings": 0,
+   "transactions": 2,
+   "inquiries": 2
+  },
+  {
+   "date": "2026-12-05",
+   "users": 48,
+   "listings": 1,
+   "transactions": 3,
+   "inquiries": 3
+  },
+  {
+   "date": "2026-12-06",
+   "users": 64,
+   "listings": 0,
+   "transactions": 2,
+   "inquiries": 2
+  },
+  {
+   "date": "2026-12-07",
+   "users": 67,
+   "listings": 0,
+   "transactions": 3,
+   "inquiries": 3
+  },
+  {
+   "date": "2026-12-08",
+   "users": 65,
+   "listings": 0,
+   "transactions": 0,
+   "inquiries": 0
+  },
+  {
+   "date": "2026-12-09",
+   "users": 45,
+   "listings": 3,
+   "transactions": 1,
+   "inquiries": 1
+  },
+  {
+   "date": "2026-12-10",
+   "users": 20,
+   "listings": 0,
+   "transactions": 7,
+   "inquiries": 7
+  },
+  {
+   "date": "2026-12-11",
+   "users": 19,
+   "listings": 1,
+   "transactions": 1,
+   "inquiries": 1
+  },
+  {
+   "date": "2026-12-12",
+   "users": 22,
+   "listings": 0,
+   "transactions": 2,
+   "inquiries": 2
+  },
+  {
+   "date": "2026-12-13",
+   "users": 34,
+   "listings": 0,
+   "transactions": 0,
+   "inquiries": 0
+  },
+  {
+   "date": "2026-12-14",
+   "users": 45,
+   "listings": 0,
+   "transactions": 3,
+   "inquiries": 3
+  },
+  {
+   "date": "2026-12-15",
+   "users": 26,
+   "listings": 0,
+   "transactions": 1,
+   "inquiries": 1
+  },
+  {
+   "date": "2026-12-16",
+   "users": 18,
+   "listings": 0,
+   "transactions": 2,
+   "inquiries": 2
+  },
+  {
+   "date": "2026-12-17",
+   "users": 10,
+   "listings": 1,
+   "transactions": 1,
+   "inquiries": 1
   }
  ]
 }
